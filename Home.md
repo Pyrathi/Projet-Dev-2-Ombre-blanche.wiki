@@ -7,10 +7,10 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Nom à compléter*  
-- *Étudiant 2 — Nom à compléter*  
-- *Étudiant 3 — Nom à compléter*  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 1 — Gokalp Daniel 
+- *Étudiant 2 — Haulet Nicolas  
+- *Étudiant 3 — Lambert Théo 
+- *Étudiant 4 — Carlier Néo
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
