@@ -7,10 +7,10 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Gokalp Daniel 
-- *Étudiant 2 — Haulet Nicolas  
-- *Étudiant 3 — Lambert Théo 
-- *Étudiant 4 — Carlier Néo
+- *Étudiant 1 — Gokalp Daniel* 
+- *Étudiant 2 — Haulet Nicolas*  
+- *Étudiant 3 — Lambert Théo* 
+- *Étudiant 4 — Carlier Néo*
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
@@ -19,10 +19,10 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
-- *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Nom](./Validation_Etudiant4.md)*
+- *[Validation Étudiant 1 – Gokalp Daniel](./Validation_Etudiant1.md)*
+- *[Validation Étudiant 2 – Haulet Nicolas](./Validation_Etudiant2.md)*
+- *[Validation Étudiant 3 – Lambert Théo](./Validation_Etudiant3.md)*
+- *[Validation Étudiant 4 – Carlier Néo](./Validation_Etudiant4.md)*
 
 ---
 
