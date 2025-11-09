@@ -18,10 +18,10 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Gokalp Daniel](./Validation_Etudiant1.md)*
-- *[Validation Étudiant 2 – Haulet Nicolas](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Lambert Théo](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Carlier Néo](./Validation_Etudiant4.md)*
+- *[Validation Étudiant 1 – Gokalp Daniel](./Validation_GokalpDaniel.md)*
+- *[Validation Étudiant 2 – Haulet Nicolas](./Validation_HauletNicolas.md)*
+- *[Validation Étudiant 3 – Lambert Théo](./Validation_LambertThéo.md)*
+- *[Validation Étudiant 4 – Carlier Néo](./Validation_CarlierNéo.md)*
 
 ---
 
