@@ -12,7 +12,7 @@
 - *Étudiant 4 — Carlier Néo*
 
 ### Sujet du groupe
-> *Décrire brièvement le sujet du projet.*
+> *Créer un jeu de choix offrant la possibilité de jouer plusieurs fois sans avoir exactement la même aventure et ayant la possibilité d'être sauvegarder dans un fichier.*
 
 ---
 
