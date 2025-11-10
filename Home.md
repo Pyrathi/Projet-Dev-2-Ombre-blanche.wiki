@@ -31,7 +31,7 @@
 
 #### 1.1 Cahier des Charges
 
-[Lien vers le cahier des charges](https://docs.google.com/document/d/1wkILt30o1xVZbnqZiWRELCHc0eakOSkcfiNRxKSpdpg/edit?usp=sharing))
+[Lien vers le cahier des charges](https://docs.google.com/document/d/1wkILt30o1xVZbnqZiWRELCHc0eakOSkcfiNRxKSpdpg/edit?usp=sharing)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
