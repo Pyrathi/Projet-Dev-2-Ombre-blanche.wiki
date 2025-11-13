@@ -26,6 +26,8 @@ Carlier Néo
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
+V1: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fcce7a4dee42f4943520bc3a0e7
+commentaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/579c6c63ab08699228b1127f410d0ca158353ea8
 
 ### 4. Séance 2 — @property
 
@@ -34,6 +36,8 @@ Carlier Néo
 ### 6. Séance 2 — Exception
 
 ### 7. Séance 2 — Avancé
+interface graphique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/99bc18ee78c334a77566b2e5618105113fa950b5
+amélioration interface graphique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d3788b67b9e39557af29c537cd47e92e7ef51f62
 
 ---
 
