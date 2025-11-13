@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-Daniel Gokalp
+*Daniel Gokalp*
 ---
 
 ## Rédiger un cahier des charges fonctionnel
