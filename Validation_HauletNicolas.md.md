@@ -22,7 +22,8 @@ Haulet Nicolas
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Correction de faute d'orthographe dans le code
+### 3. Séance 1 — Correction de faute d'orthographe dans le code,
+
 
 ### 4. Séance 2 — @property
 
