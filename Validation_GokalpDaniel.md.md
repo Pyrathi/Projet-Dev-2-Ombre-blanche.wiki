@@ -9,25 +9,28 @@ GOKALP Daniel
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
+- Point 4, 5, 6  
+- Correction d'orthographe
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-
+- Epic et user stories (epic 3, 4, 5)  
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-
+V1: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fcce7a4dee42f4943520bc3a0e7  
+-Corrections d'orthographes 
 ### 4. Séance 2 — @property
 
 ### 5. Séance 2 — Containers
 
 ### 6. Séance 2 — Exception
-
+-Gestion des erreurs.
 ### 7. Séance 2 — Avancé
 
 ---
@@ -50,4 +53,4 @@ GOKALP Daniel
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [13-11-25]*
