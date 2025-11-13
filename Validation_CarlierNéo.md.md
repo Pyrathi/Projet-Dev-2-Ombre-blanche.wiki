@@ -3,19 +3,23 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+Carlier Néo
 
 ---
 
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
+- Copier le template et partager le doc
+- Point 1,2,3,4,6 -> début de complétion
+- correction d'orthographes
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
+-Créer un diagramme basé sur le début du code à l'aide du chatbot
 
 ---
 
