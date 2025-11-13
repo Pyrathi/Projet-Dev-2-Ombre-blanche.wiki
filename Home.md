@@ -35,7 +35,7 @@
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
-→ *[Échange avec le bot](./Echange_Bot.md)*
+→ *[Échange avec le bot](https://chatgpt.com/share/690ccf81-b614-8003-bfda-f161f4cd7ec3)*
 
 ---
 
