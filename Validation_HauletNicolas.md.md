@@ -23,6 +23,7 @@ Haulet Nicolas
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Correction de faute d'orthographe dans le code,
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/52f033d252ae15399a54573e738d0c53a1c74bb7
 
 
 ### 4. Séance 2 — @property
