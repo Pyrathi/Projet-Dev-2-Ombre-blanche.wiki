@@ -52,6 +52,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/52f033d252ae15399a5
 
 ## Bonus
 
----
+Rédaction mind-map du projet:
+//gitmind.com/app/docs/fqd8mu2t [HTTPS://gitmind.com/app/docs/fqd8mu2t]
 
 *Dernière mise à jour : [date]*
+13/11/2025
