@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+*Lambert Théo*
 
 ---
 
@@ -11,11 +11,15 @@
 
 ### 1. Séance 1 — Cahier des charges
 
+-Complété le point 10 du cahier des charges, relecture & correction du cahier des charges.
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
+
+Parler avec le chatbot pour trouver idées
 
 ---
 
