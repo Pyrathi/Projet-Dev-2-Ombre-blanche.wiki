@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+Haulet Nicolas
 
 ---
 
@@ -11,17 +11,18 @@
 
 ### 1. Séance 1 — Cahier des charges
 
----
-
+-Complété le point 7 : données et intégrité
+-Complété le point 9 : critères de validation
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
 
----
+-Crée un diagramme basé sur les attentes du client fait avec son aide
+-Crée une version qui regroupe les 2 diagrammes fait en un seul
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 3. Séance 1 — Base OO
+### 3. Séance 1 — Correction de faute d'orthographe dans le code
 
 ### 4. Séance 2 — @property
 
