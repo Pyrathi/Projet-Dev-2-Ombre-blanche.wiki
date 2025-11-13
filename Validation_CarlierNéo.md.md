@@ -20,7 +20,7 @@ Carlier Néo
 
 ### 2. Séance 1 — Diagramme UML
 -Créer un diagramme basé sur le début du code à l'aide du chatbot
-
+- début des epic/user : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8df64b4ceec738942e0499e8733a3a309bd85bd7
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
