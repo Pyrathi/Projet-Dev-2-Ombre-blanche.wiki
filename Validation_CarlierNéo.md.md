@@ -56,7 +56,8 @@ amélioration interface graphique: https://github.com/Pyrathi/Projet-Dev-2-Ombre
 ---
 
 ## Bonus
-
+Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
 ---
 
 *Dernière mise à jour : [date]*
+13-11-25
