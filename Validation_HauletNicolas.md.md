@@ -18,7 +18,10 @@ Haulet Nicolas
 ### 2. Séance 1 — Diagramme UML
 
 -Crée un diagramme basé sur les attentes du client fait avec son aide
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/plantuml_export%20(2).puml
+
 -Crée une version qui regroupe les 2 diagrammes fait en un seul
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/datagramComplet.puml
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
