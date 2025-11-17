@@ -28,6 +28,9 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/datagramComplet.
 ### 3. Séance 1 — Correction de faute d'orthographe dans le code,
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/52f033d252ae15399a54573e738d0c53a1c74bb7
 
+Avancement dans le projet + implémentation de nouvelles fonctions
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c3f01ed8635d641d7be22f
+
 
 ### 4. Séance 2 — @property
 
