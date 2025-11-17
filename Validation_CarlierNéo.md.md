@@ -61,4 +61,4 @@ Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
 ---
 
 *Dernière mise à jour : [date]*
-13-11-25
+17-11-25
