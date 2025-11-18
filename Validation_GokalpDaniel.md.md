@@ -10,7 +10,7 @@ GOKALP Daniel
 
 ### 1. Séance 1 — Cahier des charges
 - Point 4, 5, 6  
-- Correction d'orthographe
+- Correction d'orthographes
 
 ---
 
