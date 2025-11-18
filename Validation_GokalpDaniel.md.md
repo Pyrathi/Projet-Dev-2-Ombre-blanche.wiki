@@ -23,7 +23,7 @@ GOKALP Daniel
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-V1: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fcce7a4dee42f4943520bc3a0e7  
+V1 (monde préhistorique): 
 -Corrections d'orthographes 
 ### 4. Séance 2 — @property
 
