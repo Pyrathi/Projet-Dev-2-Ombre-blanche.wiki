@@ -23,7 +23,7 @@ GOKALP Daniel
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-V1 (monde préhistorique): 
+V1 (monde préhistorique):
 -Corrections d'orthographes 
 ### 4. Séance 2 — @property
 
