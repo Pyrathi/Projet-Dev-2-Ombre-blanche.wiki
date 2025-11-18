@@ -30,7 +30,7 @@ V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche
 ### 5. Séance 2 — Containers
 
 ### 6. Séance 2 — Exception
--Gestion des erreurs.
+-Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/1e5a866f33ed8733e4c8dc142e04c1058cbad4c8
 ### 7. Séance 2 — Avancé
 
 ---
