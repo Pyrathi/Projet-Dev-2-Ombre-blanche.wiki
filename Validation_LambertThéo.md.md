@@ -26,6 +26,7 @@ Parler avec le chatbot pour trouver idées
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
+* V1 (monde futuriste) https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/ac467136ae2cb0dbed95846354b7cae1506ad770
 
 ### 4. Séance 2 — @property
 
