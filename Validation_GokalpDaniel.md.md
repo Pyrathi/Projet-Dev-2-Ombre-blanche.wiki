@@ -16,21 +16,19 @@ GOKALP Daniel
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
-### 2. Séance 1 — Diagramme UML
-- Epic et user stories (epic 3, 4, 5): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
+### 2. Séance 1 — Diagramme UML  - Epic et user stories (epic 3, 4, 5): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  
--Corrections d'orthographes 
+- V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  - Corrections d'orthographes 
 ### 4. Séance 2 — @property
 
 ### 5. Séance 2 — Containers
 
 ### 6. Séance 2 — Exception
--Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/1e5a866f33ed8733e4c8dc142e04c1058cbad4c8
+- Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/1e5a866f33ed8733e4c8dc142e04c1058cbad4c8
 ### 7. Séance 2 — Avancé
 
 ---
