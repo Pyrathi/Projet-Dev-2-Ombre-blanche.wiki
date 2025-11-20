@@ -32,6 +32,7 @@ commentaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/579c6
 ### 4. Séance 2 — @property
 
 ### 5. Séance 2 — Containers
+système d'inventaire contenu dans une liste : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fcce7a4dee42f4943520bc3a0e7
 
 ### 6. Séance 2 — Exception
 
