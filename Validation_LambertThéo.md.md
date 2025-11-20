@@ -19,7 +19,7 @@
 
 ### 2. Séance 1 — Diagramme UML
 
-Parler avec le chatbot pour trouver idées
+Participation à l'élaboration du diagramme
 
 ---
 
