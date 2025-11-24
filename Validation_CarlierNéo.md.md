@@ -30,11 +30,13 @@ V1: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fc
 commentaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/579c6c63ab08699228b1127f410d0ca158353ea8
 
 ### 4. Séance 2 — @property
+property pour accéder à l'inventaire du joueur : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/f36155a772916a1a99547204853f0d6c279c0edd
 
 ### 5. Séance 2 — Containers
 système d'inventaire contenu dans une liste : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/01e43333e5717fcce7a4dee42f4943520bc3a0e7
 
 ### 6. Séance 2 — Exception
+Utilisation try/except lors des choix pour s'assurer que l'utilisateur entre la bonne valeur : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d3788b67b9e39557af29c537cd47e92e7ef51f62
 
 ### 7. Séance 2 — Avancé
 interface graphique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/99bc18ee78c334a77566b2e5618105113fa950b5
