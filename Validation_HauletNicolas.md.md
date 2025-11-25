@@ -32,7 +32,8 @@ Avancement dans le projet + implémentation de nouvelles fonctions,
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c3f01ed8635d641d7be22f
 
 
-### 4. Séance 2 — @property
+### 4. Séance 2 — Création d'une nouvelle classe + @property et setter
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e
 
 ### 5. Séance 2 — Containers
 
