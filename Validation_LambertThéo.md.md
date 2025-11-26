@@ -31,9 +31,15 @@ Participation à l'élaboration du diagramme
 
 ### 4. Séance 2 — @property
 
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
+
 ### 5. Séance 2 — Containers
 
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
+
 ### 6. Séance 2 — Exception
+
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
 
 ### 7. Séance 2 — Avancé
 
