@@ -26,11 +26,11 @@ GOKALP Daniel
 - V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  
 - Corrections d'orthographes 
 ### 4. Séance 2 — @property
-
+- ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 5. Séance 2 — Containers
 
 ### 6. Séance 2 — Exception
-- Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/1e5a866f33ed8733e4c8dc142e04c1058cbad4c8
+- Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 7. Séance 2 — Avancé
 
 ---
