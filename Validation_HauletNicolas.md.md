@@ -38,6 +38,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d74
 ### 5. Séance 2 — Containers
 
 ### 6. Séance 2 — Exception
+Ajout exception, try/except, correction affichage + fonction lambda pour affichage
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871
 
 ### 7. Séance 2 — Avancé
 
