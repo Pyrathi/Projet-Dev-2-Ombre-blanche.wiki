@@ -32,7 +32,8 @@ GOKALP Daniel
 ### 6. Séance 2 — Exception
 - Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 7. Séance 2 — Avancé
-
+- Ajout d'une fonction lambda: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
+- Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ---
 
 ## Valider le code produit
