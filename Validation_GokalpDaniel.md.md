@@ -28,7 +28,7 @@ GOKALP Daniel
 ### 4. Séance 2 — @property
 - ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 5. Séance 2 — Containers
-- Ajout d'une liste qui contient les objets récoltés tout au long de l'histoire (structure de données en python): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/71d90c34e34733b5d31e7b63ef27c29a1d1635bd
+- Ajout d'une liste qui contient les objets récoltés tout au long de l'histoire (structure de données en python): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/20fc88d266672d41ebbcd04c822b7b189e3152e6
 ### 6. Séance 2 — Exception
 - Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 7. Séance 2 — Avancé
