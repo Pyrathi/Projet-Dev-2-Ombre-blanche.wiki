@@ -52,7 +52,7 @@ GOKALP Daniel
 ---
 
 ## Bonus
-- 
+- Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv
 ---
 
 *Dernière mise à jour : [29-11-25]*
