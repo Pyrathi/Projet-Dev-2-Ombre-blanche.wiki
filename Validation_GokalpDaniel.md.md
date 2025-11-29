@@ -32,9 +32,9 @@ GOKALP Daniel
 ### 6. Séance 2 — Exception
 - Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 7. Séance 2 — Avancé
-- Ajout d'une fonction lambda: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
+- Ajout d'une fonction décorateur:  
 - Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
-- Ajout d'expression régulière (regex): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/30d890f79a7c87e215985534080a9f4139064acb
+- Ajout d'expression régulière (regex): 
 ---
 
 ## Valider le code produit
