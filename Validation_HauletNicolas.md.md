@@ -35,7 +35,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c
 ### 4. Séance 2 — Création d'une nouvelle classe + @property et setter
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e
 
-### 5. Séance 2 — Containers
+### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791
 
 ### 6. Séance 2 — Exception
 Ajout exception, try/except, correction affichage + fonction lambda pour affichage
