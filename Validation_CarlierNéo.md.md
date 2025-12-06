@@ -65,7 +65,7 @@ Carlier Néo
 ---
 
 ## Bonus
-- Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
+- Rajout mind map partie médiévale : https://gitmind.com/app/docs/f4n19fbw
 
 ---
 
