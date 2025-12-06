@@ -48,7 +48,7 @@ Carlier Néo
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-
+- ajout 3 tests unitaire au monde médiéval : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/6a0110ddbf5032160e5985b9427902982b7c1b88
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
