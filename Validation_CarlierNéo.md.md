@@ -59,13 +59,13 @@ Carlier Néo
 - aide aux autres membres si besoin
 
 ### 10. Séance 3 — Git
-nombre de commits : +- 20
-format des commits : noms expliquant le contenu des commits
+- nombre de commits : +- 20
+- format des commits : noms expliquant le contenu des commits
 
 ---
 
 ## Bonus
-Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
+- Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
 
 ---
 
