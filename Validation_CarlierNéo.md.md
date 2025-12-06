@@ -54,8 +54,13 @@ Carlier Néo
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
+- création du repository github
+- création de la base du code pour lancer le projet
+- aide aux autres membres si besoin
 
 ### 10. Séance 3 — Git
+nombre de commits : +- 20
+format des commits : noms expliquant le contenu des commits
 
 ---
 
@@ -65,4 +70,4 @@ Rajout mind map partie médiévale : HTTPS://gitmind.com/app/docs/fqd8mu2t
 ---
 
 *Dernière mise à jour : [date]*
-17-11-25
+06-12-25
