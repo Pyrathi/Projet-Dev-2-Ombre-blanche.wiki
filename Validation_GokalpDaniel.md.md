@@ -51,11 +51,11 @@ GOKALP Daniel
 - Création d'une fonction de base: la fonction de fin du jeu
 ### 10. Séance 3 — Git
 - Nombres de commit: +- 15
-- Format
+- Format des commits : noms expliquant le contenu des commits
 ---
 
 ## Bonus
 - Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv
 ---
 
-*Dernière mise à jour : [29-11-25]*
+*Dernière mise à jour : [11-12-25]*
