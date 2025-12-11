@@ -40,7 +40,7 @@ GOKALP Daniel
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-
+- ajout de 2 test unitaires dans le préhistorique:
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
