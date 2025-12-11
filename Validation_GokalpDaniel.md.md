@@ -40,15 +40,18 @@ GOKALP Daniel
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-- ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Test_prehistorique/test_prehistorique.py
+- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Test_prehistorique/test_prehistorique.py
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-
+- Création du monde préhistorique
+- Participation et élaboration d'un partie du cahier des charges et de la partie préhistorique de la mind-map
+- Création d'une fonction de base: la fonction de fin du jeu
 ### 10. Séance 3 — Git
-
+- Nombres de commit: +- 15
+- Format
 ---
 
 ## Bonus
