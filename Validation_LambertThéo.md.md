@@ -61,13 +61,16 @@ Lambda, Générateur & Décorateur https://github.com/Pyrathi/Projet-Dev-2-Ombre
 
 -Réalisation du Wiki du Projet
 -
--
+---
 
 ### 10. Séance 3 — Git
 
 ---
 
 ## Bonus
+
+- Mind Map partie Futuriste https://gitmind.com/app/docs/fuxunlnd
+
 
 ---
 
