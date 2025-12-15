@@ -57,7 +57,7 @@ Lambda, Générateur & Décorateur https://github.com/Pyrathi/Projet-Dev-2-Ombre
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
-### 9. Séance 3 — Participation$
+### 9. Séance 3 — Participation
 
 -Réalisation du Wiki du Projet
 -
