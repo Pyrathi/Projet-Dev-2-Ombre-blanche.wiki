@@ -43,7 +43,8 @@ Ajout exception, try/except, correction affichage + fonction lambda pour afficha
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871
 
 ### 7. Séance 2 — Avancé
-Ajout décorateur et ternaire : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc
+Ajout décorateur et ternaire 
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc
 ---
 
 ## Valider le code produit
