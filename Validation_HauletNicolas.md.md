@@ -43,14 +43,17 @@ Ajout exception, try/except, correction affichage + fonction lambda pour afficha
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871
 
 ### 7. Séance 2 — Avancé
-Ajout décorateur et ternaire 
+Ajout décorateur et ternaire,
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc
 ---
 
 ## Valider le code produit
 
-### 8. Séance 3 — Spécifications et tests unitaires
+### 8. Séance 3 — Spécifications et tests unitaires,
 Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py
+
+Ajout Spécifications,
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/c6175e4a72e278b40137b5af4eaed2aa5ac0e31e
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
