@@ -72,8 +72,8 @@ Spécifications & Tests unitaires pour monde futuristehttps://github.com/Pyrathi
 
 ### 10. Séance 3 — Git
 
-8 Commits
-Commits avec pour nom (souvent) contenu des commits
+-8 Commits
+-Commits avec pour nom (souvent) contenu des commits
 
 ---
 
