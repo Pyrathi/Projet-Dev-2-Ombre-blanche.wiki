@@ -56,18 +56,25 @@ Carlier Néo
 
 ### 9. Séance 3 — Participation
 - création du repository github
-- création de la base du code pour lancer le projet
+- création de la base du code pour lancer le projet (classe jeu+classe InterfaceConsole et InterfaceTk)
+- séparation en sous-ficher pour le monde médiéval : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e7d52dad2fef62bc8065904fccaab02181a798a1
 - aide aux autres membres si besoin
 
 ### 10. Séance 3 — Git
-- nombre de commits : +- 20
-- format des commits : noms expliquant le contenu des commits
+- nombre de commits : +- 30
+- format des commits : noms expliquant le contenu des commits (exemple : [ajout supprimer sauvegarde medieval](https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/641a322ae1b382173f6a3d282e5cedf39b6a5946))
 
 ---
 
 ## Bonus
 - Rajout mind map partie médiévale : https://gitmind.com/app/docs/f4n19fbw
 - Amélioration de l'interface graphique (ajout icones) https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b0fe7e78e681acad7b77af60f5ea37de26f535a4
+<img width="574" height="214" alt="image" src="https://github.com/user-attachments/assets/3aa7c5f4-69ea-4190-b5b0-ef0bf56ffa7e" />
+
+- création d'une fausse interface pour faire les tests dans le fichier tests/fake_interface : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/6a0110ddbf5032160e5985b9427902982b7c1b88
+- amélioration de l'image de fond de l'interface console et repositionnement du texte (lignes 720 --> 740, 810 --> 884): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/840ebde27839446ba3d63ebfa076aa83a44faf6d
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/47decd8e-94d3-4aff-bfd9-ab7786df2d08" />
+
 
 ---
 
