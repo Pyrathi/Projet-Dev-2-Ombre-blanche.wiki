@@ -57,7 +57,8 @@ GOKALP Daniel
 
 ## Bonus
 - Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv  
-- Ajout de bouton dans l'interface graphique (partie monde préhistorique):
+- Ajout de bouton dans l'interface graphique (partie monde préhistorique):  
+- Ajout d'une sauvegarde: 
 ---
 
 *Dernière mise à jour : [18-12-25]*
