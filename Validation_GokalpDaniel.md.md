@@ -49,7 +49,7 @@ GOKALP Daniel
 - Création du monde préhistorique
 - Participation et élaboration d'un partie du cahier des charges et de la partie préhistorique de la mind-map
 - Création d'une fonction de base: la fonction de fin du jeu
-- Amélioration globale de la partie lancement: 
+- Amélioration globale de la partie lancement: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/fc88dc3ca88681e328fe72b7087caa94feb6d442  
 ### 10. Séance 3 — Git
 - Nombres de commit: +- 15
 - Format des commits : noms expliquant le contenu des commits
@@ -57,7 +57,7 @@ GOKALP Daniel
 
 ## Bonus
 - Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv  
-- Ajout de bouton dans l'interface graphique (partie monde préhistorique):  
+- Ajout de bouton dans l'interface graphique (partie monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/fc88dc3ca88681e328fe72b7087caa94feb6d442  
 - Ajout d'une sauvegarde: 
 ---
 
