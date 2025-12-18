@@ -49,13 +49,15 @@ GOKALP Daniel
 - Création du monde préhistorique
 - Participation et élaboration d'un partie du cahier des charges et de la partie préhistorique de la mind-map
 - Création d'une fonction de base: la fonction de fin du jeu
+- Amélioration globale de la partie lancement: 
 ### 10. Séance 3 — Git
 - Nombres de commit: +- 15
 - Format des commits : noms expliquant le contenu des commits
 ---
 
 ## Bonus
-- Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv
+- Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv  
+- Ajout de bouton dans l'interface graphique (partie monde préhistorique):
 ---
 
-*Dernière mise à jour : [11-12-25]*
+*Dernière mise à jour : [18-12-25]*
