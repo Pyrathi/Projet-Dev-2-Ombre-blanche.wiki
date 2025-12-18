@@ -11,7 +11,7 @@
 
 ### 1. Séance 1 — Cahier des charges
 
--Complété le point 10 du cahier des charges, relecture & correction du cahier des charges.
+-A complété le point 10 du cahier des charges, relecture & correction du cahier des charges.
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### 2. Séance 1 — Diagramme UML
 
-Participation à l'élaboration du diagramme
+Participation à l'élaboration du diagramme & Epic User stories
 
 ---
 
@@ -33,12 +33,13 @@ Participation à l'élaboration du diagramme
 
 ### 4. Séance 2 — @property
 
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
+1er non fonctionnel(pas encore utilisé) https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43 
+2eme fonctionnel (utilisé) https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/f8f8bb1a6e26e48b210a96c83af40e065a315d1e
 
 ### 5. Séance 2 — Containers
 
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15 (Nv Container (Liste))
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15 (Nouveau Container (Liste))
 
 ### 6. Séance 2 — Exception
 
@@ -53,17 +54,26 @@ Lambda, Générateur & Décorateur https://github.com/Pyrathi/Projet-Dev-2-Ombre
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
---- Pas encore fait
+Spécifications & Tests unitaires pour monde futuristehttps://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2ca5b210fb754e791976db61525c4dfab513af9a
+
+
+--- 
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
 
 -Réalisation du Wiki du Projet
+-Création du monde futuriste
+-Participation à la création du mindmap (partie futuriste)
 -
+
 ---
 
 ### 10. Séance 3 — Git
+
+8 Commits
+Commits avec pour nom (souvent) contenu des commits
 
 ---
 
