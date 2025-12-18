@@ -73,7 +73,7 @@ Carlier Néo
 
 - création d'une fausse interface pour faire les tests dans le fichier tests/fake_interface : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/6a0110ddbf5032160e5985b9427902982b7c1b88
 - amélioration de l'image de fond de l'interface console et repositionnement du texte (lignes 720 --> 740, 810 --> 884): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/840ebde27839446ba3d63ebfa076aa83a44faf6d
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/47decd8e-94d3-4aff-bfd9-ab7786df2d08" />
+<img width="2560" height="1500" alt="image" src="https://github.com/user-attachments/assets/47decd8e-94d3-4aff-bfd9-ab7786df2d08" />
 
 
 ---
