@@ -51,7 +51,7 @@ GOKALP Daniel
 - Création d'une fonction de base: la fonction de fin du jeu
 - Amélioration globale de la partie lancement: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/fc88dc3ca88681e328fe72b7087caa94feb6d442  
 ### 10. Séance 3 — Git
-- Nombres de commit: +- 15
+- Nombres de commit: 18
 - Format des commits : noms expliquant le contenu des commits
 ---
 
