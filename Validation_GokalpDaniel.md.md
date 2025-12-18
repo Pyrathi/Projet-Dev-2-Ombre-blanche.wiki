@@ -58,7 +58,7 @@ GOKALP Daniel
 ## Bonus
 - Rédaction mind-map du projet (partie monde préhistorique): https://gitmind.com/app/docs/fvfhllnv  
 - Ajout de bouton dans l'interface graphique (partie monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/fc88dc3ca88681e328fe72b7087caa94feb6d442  
-- Ajout d'une sauvegarde: 
+- Ajout d'une sauvegarde: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00ce0c86d470815e6110623a03f1e8301d904a  
 ---
 
 *Dernière mise à jour : [18-12-25]*
