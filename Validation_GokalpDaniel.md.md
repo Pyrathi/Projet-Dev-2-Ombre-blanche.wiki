@@ -34,14 +34,16 @@ GOKALP Daniel
 ### 7. Séance 2 — Avancé
 - Ajout d'une fonction décorateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45
 - Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
-- Ajout d'expression régulière (regex): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45
+- Ajout d'expression régulière (regex): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45  
+Le générateur diminue l'intensité des flammes et le décorateur ainsi que regex gèrent toutes les erreurs du monde préhistorique, plus précisément lorsqu'il y a des choix dans l'histoire.
 ---
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d2b3b8aa08b0c958aa24be3eee724de9143f0fa8   
--Ajout des PRE/POST pour expliqué ce qu'il se passe avant et après les tests unitaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2616b369467522d3324ebaf03f38e7571c8779ef
+- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d2b3b8aa08b0c958aa24be3eee724de9143f0fa8  
+Ces tests vérifient que les objets sont biens dans l'inventaire et que la diminution ou l'augmentation de la barre de santé soit faite correctement.  
+- Ajout des PRE/POST pour expliqué ce qu'il se passe avant et après les tests unitaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2616b369467522d3324ebaf03f38e7571c8779ef
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
