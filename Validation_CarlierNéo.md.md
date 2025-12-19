@@ -63,6 +63,7 @@ Carlier Néo
 - création de la base du code pour lancer le projet (classe jeu+classe InterfaceConsole et InterfaceTk)
 - séparation en sous-ficher pour le monde médiéval : https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e7d52dad2fef62bc8065904fccaab02181a798a1
 - amélioration de l'image de fond de l'interface console et repositionnement du texte (lignes 720 --> 740, 810 --> 884): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/840ebde27839446ba3d63ebfa076aa83a44faf6d
+- Réalisation de toute la partie monde médiéval
 
 ### 10. Séance 3 — Git
 - nombre de commits : +- 30
