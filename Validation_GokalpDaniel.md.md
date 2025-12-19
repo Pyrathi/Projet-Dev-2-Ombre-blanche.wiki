@@ -40,7 +40,8 @@ GOKALP Daniel
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Test_prehistorique/test_prehistorique.py
+- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Test_prehistorique/test_prehistorique.py  
+-Ajout des PRE/POST pour expliqué ce qu'il se passe avant et après les tests unitaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2616b369467522d3324ebaf03f38e7571c8779ef
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
