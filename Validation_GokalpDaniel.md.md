@@ -40,7 +40,7 @@ GOKALP Daniel
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Test_prehistorique/test_prehistorique.py  
+- Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d2b3b8aa08b0c958aa24be3eee724de9143f0fa8   
 -Ajout des PRE/POST pour expliqué ce qu'il se passe avant et après les tests unitaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2616b369467522d3324ebaf03f38e7571c8779ef
 ---
 
@@ -52,7 +52,7 @@ GOKALP Daniel
 - Création d'une fonction de base: la fonction de fin du jeu
 - Amélioration globale de la partie lancement: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/fc88dc3ca88681e328fe72b7087caa94feb6d442  
 ### 10. Séance 3 — Git
-- Nombres de commit: 18
+- Nombres de commit: 19
 - Format des commits : noms expliquant le contenu des commits
 ---
 
@@ -62,4 +62,4 @@ GOKALP Daniel
 - Ajout d'une sauvegarde: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00ce0c86d470815e6110623a03f1e8301d904a  
 ---
 
-*Dernière mise à jour : [18-12-25]*
+*Dernière mise à jour : [19-12-25]*
