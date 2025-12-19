@@ -26,14 +26,15 @@ GOKALP Daniel
 - V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  
 - Corrections d'orthographes 
 ### 4. Séance 2 — @property
-- ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
+- ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
+Ce property temperature sert à contrôler l’accès à un attribut "temperature" en ajoutant des règles de validation quand on le lit ou quand on le modifie.
 ### 5. Séance 2 — Containers
 - Ajout d'une liste qui contient les objets récoltés tout au long de l'histoire (structure de données en python): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/20fc88d266672d41ebbcd04c822b7b189e3152e6
 ### 6. Séance 2 — Exception
 - Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
 ### 7. Séance 2 — Avancé
-- Ajout d'une fonction décorateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45
-- Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
+- Ajout d'une fonction décorateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45  
+- Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db   
 - Ajout d'expression régulière (regex): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45  
 Le générateur diminue l'intensité des flammes et le décorateur ainsi que regex gèrent toutes les erreurs du monde préhistorique, plus précisément lorsqu'il y a des choix dans l'histoire.
 ---
