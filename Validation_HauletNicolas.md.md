@@ -66,9 +66,9 @@ Ajout ternaire(ligne 450)
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires,
-Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py
+Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py  
 
-### Ajout Spécifications  
+Ajout Spécifications    
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/c6175e4a72e278b40137b5af4eaed2aa5ac0e31e  
 ---
 
@@ -86,4 +86,4 @@ Rédaction mind-map du projet:
 HTTPS://gitmind.com/app/docs/fqd8mu2t
 
 *Dernière mise à jour : [date]*
-13/11/2025
+21/12/2025
