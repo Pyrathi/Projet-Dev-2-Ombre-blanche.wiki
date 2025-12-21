@@ -33,7 +33,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c
 
 
 ### 4. Séance 2 — Création d'une nouvelle classe + @property et setter
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e  
 Nouvelle classe (ligne 11->28)  
 @Property(ligne 17)  
 Setter(Ligne 21)
