@@ -38,11 +38,11 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d74
 * Ajout @Property(ligne 17)  
 * Ajout Setter et getter(Ligne 21)
 
-### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris  
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791  
+### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris   
 * Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea  
-* Ajout de tout les choix + utilisation avec affichage en fin de partie( lignes 560-->563, 583-->586, 697-->700 )
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791     
+* Ajout de tout les choix + utilisation avec affichage en fin de partie( lignes 560-->563, 583-->586, 697-->700 )  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea 
 
 ### 6. Séance 2 — Exception
 * Ajout exception, try/except, correction affichage + fonction lambda pour affichage
