@@ -73,7 +73,7 @@ Carlier Néo
 ---
 
 ## Bonus
-- Rajout mind map partie médiévale : https://gitmind.com/app/docs/f4n19fbw
+- Rajout mind map partie médiévale : https://gitmind.com/app/docs/fbqcy8wg
 - Amélioration de l'interface graphique (ajout icones) https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b0fe7e78e681acad7b77af60f5ea37de26f535a4
 <img width="574" height="214" alt="image" src="https://github.com/user-attachments/assets/3aa7c5f4-69ea-4190-b5b0-ef0bf56ffa7e" />
 
