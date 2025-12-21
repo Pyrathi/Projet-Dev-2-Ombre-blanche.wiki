@@ -34,7 +34,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c
 
 ### 4. Séance 2 — Création d'une nouvelle classe + @property et setter
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e  
-Nouvelle classe (ligne 11->28)  
+Nouvelle classe (ligne 11-->28)  
 @Property(ligne 17)  
 Setter(Ligne 21)
 
@@ -42,18 +42,21 @@ Setter(Ligne 21)
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791  
 Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea  
-Ajout de tout les choix + utilisation avec affichage en fin de partie( ligne 560->563, 583->586, 697->700 )
+Ajout de tout les choix + utilisation avec affichage en fin de partie( ligne 560-->563, 583-->586, 697-->700 )
 
 ### 6. Séance 2 — Exception
 Ajout exception, try/except, correction affichage + fonction lambda pour affichage
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871     
-Ajout exception(ligne 23->26)  
-Utilisation de l'exception et capture(ligne 233->236)  
+Ajout exception(ligne 23-->26)  
+Utilisation de l'exception et capture(ligne 233-->236)  
 
 
-### 7. Séance 2 — Avancé
+### 7. Séance 2 — Avancé  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871  
+Ajout lambda(ligne)  
 Ajout décorateur et ternaire
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc
+
 ---
 
 ## Valider le code produit
