@@ -167,7 +167,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2ca5b210fb754e79197
 
 ## Bonus
 
-- Mind Map partie Futuriste https://gitmind.com/app/docs/fuxunlnd
+- Mind Map partie Futuriste https://gitmind.com/app/docs/fbqcy8wg
 - Choix aléatoire : implémentation d’un choix qui apparaît de manière aléatoire pour varier le déroulement du jeu (import random).
 - Décorateur – Affichage lent : implémentation de l’affichage progressif du texte narratif, caractère par caractère, donnant l’impression que le maître du jeu tape au clavier. Cette approche rend la narration plus immersive et interactive. Bien que le concept reste simple, le code combine gestion de l’affichage en mode console et graphique, ainsi que synchronisation du texte avec l’interface, ce qui en fait une fonctionnalité d’une complexité intermédiaire (réalisé avec aide IA générative).
 
