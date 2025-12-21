@@ -36,7 +36,8 @@ GOKALP Daniel
 - Ajout d'une liste qui contient les objets récoltés tout au long de l'histoire (structure de données en python): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/20fc88d266672d41ebbcd04c822b7b189e3152e6  
 - ligne 129-150 (actuellement)
 ### 6. Séance 2 — Exception
-- Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db
+- Gestion des erreurs: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
+- ligne 159-161 (actuellement)
 ### 7. Séance 2 — Avancé
 - Ajout d'une fonction décorateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8cb5a3221f856646add5536c6e2a5ad5b9aaac45  
 - Ajout d'un générateur: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db   
