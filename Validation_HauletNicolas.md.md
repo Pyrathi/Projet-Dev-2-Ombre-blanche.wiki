@@ -38,8 +38,11 @@ Nouvelle classe (ligne 11->28)
 @Property(ligne 17)  
 Setter(Ligne 21)
 
-### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791
+### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791  
+Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea  
+Ajout de tout les choix + affichage en fin de partie( ligne )
 
 ### 6. Séance 2 — Exception
 Ajout exception, try/except, correction affichage + fonction lambda pour affichage
