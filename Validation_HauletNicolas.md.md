@@ -86,8 +86,14 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e
 
 ## Bonus
 
-Rédaction mind-map du projet:
-HTTPS://gitmind.com/app/docs/fqd8mu2t
+* Rédaction mind-map du projet: HTTPS://gitmind.com/app/docs/fqd8mu2t  
+  
+* Rajout partie romance du mind map: https://gitmind.com/app/docs/fbqcy8wg  
+  
+* Ajout interface graphique  
+  * https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/ce3fea03cc4a231bd0330a15a07e16c1d033728a  
+  * https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/99b41d56a8eaaa7c733b222973be35648c8c4b9f  
+
 
 *Dernière mise à jour : [date]*
 21/12/2025
