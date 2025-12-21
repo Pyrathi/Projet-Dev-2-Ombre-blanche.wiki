@@ -18,19 +18,20 @@ GOKALP Daniel
 
 ### 2. Séance 1 — Diagramme UML
 - Epic et user stories (epic 3, 4, 5, 6):  
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00e24f2379e036624e393e4870ea6f127d8870 
+- https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
+- https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00e24f2379e036624e393e4870ea6f127d8870 
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
 - V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  
-- lignes 718-775 actuellement)
+- lignes 718-775 (actuellement)
 - Corrections d'orthographes 
 ### 4. Séance 2 — @property
 - ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
-Ce property temperature sert à contrôler l’accès à un attribut "temperature" en ajoutant des règles de validation quand on le lit ou quand on le modifie.
+- Ce property temperature sert à contrôler l’accès à un attribut "temperature" en ajoutant des règles de validation quand on le lit ou quand on le modifie.  
+- ligne 152-162 (actuellement)
 ### 5. Séance 2 — Containers
 - Ajout d'une liste qui contient les objets récoltés tout au long de l'histoire (structure de données en python): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/20fc88d266672d41ebbcd04c822b7b189e3152e6
 ### 6. Séance 2 — Exception
