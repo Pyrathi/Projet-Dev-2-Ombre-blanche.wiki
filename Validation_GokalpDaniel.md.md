@@ -52,7 +52,7 @@ GOKALP Daniel
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 - Ajout de 2 test unitaires dans le préhistorique: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d2b3b8aa08b0c958aa24be3eee724de9143f0fa8  
-Ces tests vérifient que les objets sont biens dans l'inventaire et que la diminution ou l'augmentation de la barre de santé soit faite correctement.  
+- Ces tests vérifient que les objets sont biens dans l'inventaire et que la diminution ou l'augmentation de la barre de santé soit faite correctement.  
 - ligne 33-77 (actuellement)  
 - Ajout des PRE/POST pour expliqué ce qu'il se passe avant et après les tests unitaires: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2616b369467522d3324ebaf03f38e7571c8779ef  
 - ligne 43-47 et 57-63 (actuellement)
@@ -76,7 +76,7 @@ Ces tests vérifient que les objets sont biens dans l'inventaire et que la dimin
 - bouton pour voir l'inventaire ainsi que la barre de vie dans l'interface graphique.  
 - ligne 1032-1047 (actuellement)
 - Ajout d'une sauvegarde: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00ce0c86d470815e6110623a03f1e8301d904a  
-- cette fonctionnalité permet de sauvegarder la partie d'un joueur dans un fichier `JSON` (1 seul sauvegarde), de charger la partie sauvegardé et de supprimer la sauvegarde lors de la fin de la partie.  
+- Cette fonctionnalité permet de sauvegarder la partie d'un joueur dans un fichier `JSON` (1 seul sauvegarde), de charger la partie sauvegardé et de supprimer la sauvegarde lors de la fin de la partie.  
 - ligne 164-241 (actuellement)
 ---
 
