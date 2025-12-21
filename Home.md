@@ -45,7 +45,11 @@
 
 #### 2.1 Diagrammes de classes
 
+→ *[Image du diagramme UML](https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/UML/uml.png)*
+
 #### 2.2 EPIC / User stories
+
+→ *[Epic / User stories](https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/Epic_User.txt)*
 
 #### 2.3 Application obtenue
 
