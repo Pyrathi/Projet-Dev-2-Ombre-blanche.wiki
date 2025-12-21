@@ -46,9 +46,9 @@ Ajout de tout les choix + utilisation avec affichage en fin de partie( ligne 560
 
 ### 6. Séance 2 — Exception
 Ajout exception, try/except, correction affichage + fonction lambda pour affichage
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871  
-Ajout exception(ligne 23->26)
-Utilisation de l'exception et capture(ligne 233->236)
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871     
+Ajout exception(ligne 23->26)  
+Utilisation de l'exception et capture(ligne 233->236)  
 
 
 ### 7. Séance 2 — Avancé
