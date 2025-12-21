@@ -48,8 +48,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c7255
 ### 6. Séance 2 — Exception
 * Ajout exception, try/except, correction affichage + fonction lambda pour affichage
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871     
-* Ajout exception(lignes 23-->26)  
-* Utilisation de l'exception et capture(lignes 233-->236)  
+  * Ajout exception(lignes 23-->26)  
+  * Utilisation de l'exception et capture(lignes 233-->236)  
 
 
 ### 7. Séance 2 — Avancé  
