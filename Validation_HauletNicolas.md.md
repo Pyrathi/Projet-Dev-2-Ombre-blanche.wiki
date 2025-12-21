@@ -52,8 +52,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c6341
 
 
 ### 7. Séance 2 — Avancé  
+ * Ajout lambda(ligne 42)  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871  
-* Ajout lambda(ligne 42)  
 Ajout décorateur et ternaire
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc  
 * Ajout décorateur(lignes 44-->61)
