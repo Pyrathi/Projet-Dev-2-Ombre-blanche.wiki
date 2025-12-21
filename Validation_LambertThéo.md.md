@@ -1,4 +1,4 @@
-# Validation individuelle (pas fini)
+# Validation individuelle
 
 ---
 
@@ -11,7 +11,7 @@
 
 ### 1. Séance 1 — Cahier des charges
 
-- Contribution directe au point 10 du cahier des charges, incluant la lecture attentive, la rédaction des détails manquants, ainsi que la relecture et la correction complète du document afin d’assurer la cohérence et la clarté du cahier des charges pour l’ensemble du projet
+- Contribution directe au point 10 du cahier des charges, ainsi que la relecture et la correction du document afin d’ajouter les détails éventuels manquants et d' assurer la cohérence et la clarté du cahier des charges pour l’ensemble du projet
 
 ---
 
@@ -19,7 +19,11 @@
 
 ### 2. Séance 1 — Diagramme UML
 
-- Participation à l’élaboration du diagramme ainsi qu’à la rédaction et à l’organisation des Epic User Stories, en contribuant à structurer les fonctionnalités et à clarifier les interactions pour une meilleure compréhension du projet.
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/96c12f087bc42782394d7622bc1bdca9251fe1e3
+
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/71b7b285a7c1e262741d11969f35e4bd643c5c57
+
+- Participation à l’élaboration du diagramme ainsi qu’à la rédaction et à l’organisation des Epic User Stories (monde futuriste, voir lien), en contribuant à structurer les fonctionnalités et à clarifier les interactions pour une meilleure compréhension du projet.
 
 ---
 
@@ -33,8 +37,8 @@
 
 ---> Avancement Monde futuriste https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15
 
-1) création de la classe MondeFuturiste : fichier Monde Perso,  futuriste.py   line 8
-2) Instanciation :  fichier Monde Perso,  main.py  line 242
+1) création de la classe MondeFuturiste : 2ieme lien fichier Monde Perso,  futuriste.py   line 8
+2) Instanciation :  2ieme lien fichier Monde Perso,  main.py  line 242
 
 ### 4. Séance 2 — @property
 
@@ -50,13 +54,12 @@ Un getter permet de la lire, et un setter permet de la modifier de manière séc
 
 ### 5. Séance 2 — Containers
 
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/d21d8d989e628eac4508e9dade418270d2531c43
 
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15 (Nouveau Container (Liste))
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15 
 
 - Création d’une liste permettant de stocker l’historique de progression du joueur, en enregistrant les différentes étapes ou scènes qu’il a traversées dans l’histoire.
 
-   - création liste vide : fichier B avancement Futurise, futuriste.py line 26
+   - création liste vide :  futuriste.py line 26
 
 
 ### 6. Séance 2 — Exception
@@ -76,6 +79,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3073c67ff63ea533155
 ### 7. Séance 2 — Avancé
 
 Lambda, Générateur & Décorateur https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/72aa986e92a14ac8f2b21a52020f05c5e5208e15 (3/3)
+
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/7c6a9552ea6bfb75e6378905319711af84312050  (mise à jour décorateur pour interface graphique)
 
 A) lambda
 
@@ -134,7 +139,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2ca5b210fb754e79197
 
 ### 9. Séance 3 — Participation
 
-- Participation active aux discussions de groupe sur le thème : élaboration du cahier des charges, échanges sur le chatbot et réalisation des diagrammes.
+- Participation active aux discussions de groupe sur le thème : élaboration du cahier des charges, échanges sur le chatbot et réalisation d'une partie des diagrammes.
 
 - Initialisation et développement du wiki du projet.
 
@@ -154,7 +159,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2ca5b210fb754e79197
 
 ### 10. Séance 3 — Git
 
-- 9 Commits
+- 11 Commits
 
 - Chaque commit est généralement nommé en fonction de son contenu, afin de faciliter le suivi des modifications et la compréhension de l’historique du projet
 
@@ -164,7 +169,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2ca5b210fb754e79197
 
 - Mind Map partie Futuriste https://gitmind.com/app/docs/fuxunlnd
 - Choix aléatoire : implémentation d’un choix qui apparaît de manière aléatoire pour varier le déroulement du jeu (import random).
-- Décorateur – Affichage lent : implémentation de l’affichage progressif du texte narratif, caractère par caractère, donnant l’impression que le maître du jeu tape au clavier. Cette approche rend la narration plus immersive et interactive. Bien que le concept reste simple, le code combine gestion de l’affichage en mode console et graphique, ainsi que synchronisation du texte avec l’interface, ce qui en fait une fonctionnalité d’une complexité intermédiaire.
+- Décorateur – Affichage lent : implémentation de l’affichage progressif du texte narratif, caractère par caractère, donnant l’impression que le maître du jeu tape au clavier. Cette approche rend la narration plus immersive et interactive. Bien que le concept reste simple, le code combine gestion de l’affichage en mode console et graphique, ainsi que synchronisation du texte avec l’interface, ce qui en fait une fonctionnalité d’une complexité intermédiaire (réalisé avec aide IA générative).
 
 
 
