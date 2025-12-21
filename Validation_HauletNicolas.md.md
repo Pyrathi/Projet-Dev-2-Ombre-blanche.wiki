@@ -40,7 +40,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d74
 
 ### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris   
 * Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
-https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791     
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791  
+      
 * Ajout de tout les choix + utilisation avec affichage en fin de partie( lignes 560-->563, 583-->586, 697-->700 )  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea 
 
@@ -54,12 +55,14 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c6341
 ### 7. Séance 2 — Avancé  
  * Ajout lambda(ligne 42)  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871  
+   
 Ajout décorateur et ternaire
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc  
 * Ajout décorateur(lignes 44-->61)
 Utilisation décorateur(lignes 308, 340)  
-Ternaire: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e03579b85e7d654c6e3048  
-* Ajout ternaire(ligne 450)
+    
+* Ajout ternaire(ligne 450)  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e03579b85e7d654c6e3048  
 
 ---
 
