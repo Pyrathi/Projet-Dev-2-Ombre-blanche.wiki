@@ -34,40 +34,40 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/147091caf0c97f4a93c
 
 ### 4. Séance 2 — Création d'une nouvelle classe + @property et setter
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/4796c9d9100a7bb0d7461337c51a54273b8a969e  
-Nouvelle classe (lignes 11-->28)  
-Ajout @Property(ligne 17)  
-Ajout Setter et getter(Ligne 21)
+*Nouvelle classe (lignes 11-->28)  
+*Ajout @Property(ligne 17)  
+*Ajout Setter et getter(Ligne 21)
 
 ### 5. Séance 2 — Containers, Ajout liste et dictionnaire pour mémoriser et afficher les choix pris  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/e0a4071097d95edbea63099b44db521b90856791  
-Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
+*Ajout liste et dictionnaire pour répertorier choix pris(ligne 82->88)  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/2d89aa031698f0c725539ff2fa32e1dab7b332ea  
-Ajout de tout les choix + utilisation avec affichage en fin de partie( lignes 560-->563, 583-->586, 697-->700 )
+*Ajout de tout les choix + utilisation avec affichage en fin de partie( lignes 560-->563, 583-->586, 697-->700 )
 
 ### 6. Séance 2 — Exception
-Ajout exception, try/except, correction affichage + fonction lambda pour affichage
+*Ajout exception, try/except, correction affichage + fonction lambda pour affichage
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871     
-Ajout exception(lignes 23-->26)  
-Utilisation de l'exception et capture(lignes 233-->236)  
+*Ajout exception(lignes 23-->26)  
+*Utilisation de l'exception et capture(lignes 233-->236)  
 
 
 ### 7. Séance 2 — Avancé  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c634187f0b059987f72aa5e871  
-Ajout lambda(ligne 42)  
+*Ajout lambda(ligne 42)  
 Ajout décorateur et ternaire
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc  
-Ajout décorateur(lignes 44-->61)
+*Ajout décorateur(lignes 44-->61)
 Utilisation décorateur(lignes 308, 340)  
 Ternaire: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e03579b85e7d654c6e3048  
-Ajout ternaire(ligne 450)
+*Ajout ternaire(ligne 450)
 
 ---
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires,  
-Ajout spécification https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/c6175e4a72e278b40137b5af4eaed2aa5ac0e31e  
-Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py  
+*Ajout spécification https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/c6175e4a72e278b40137b5af4eaed2aa5ac0e31e  
+*Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py  
 
 ---
 
