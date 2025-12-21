@@ -79,7 +79,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e
 
 ### 9. Séance 3 — Participation
 
-### 10. Séance 3 — Git
+### 10. Séance 3 — Git  
+* 12 commits
 
 ---
 
