@@ -26,6 +26,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00e24f2379e036624
 
 ### 3. Séance 1 — Base OO
 - V1 (monde préhistorique): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/dcbb60123e8871f62ad605e242d1f1dab13f87a6  
+- lignes 718-775 actuellement)
 - Corrections d'orthographes 
 ### 4. Séance 2 — @property
 - ajout d'un @property: https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/3b3cb631a3f3229cf543aa55cb8b0b3976dde3db  
