@@ -70,6 +70,7 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e
 
 ### 8. Séance 3 — Spécifications et tests unitaires,  
 * Ajout spécification https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/c6175e4a72e278b40137b5af4eaed2aa5ac0e31e  
+    
 * Ajout de 3 tests unitaires https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/test_romance.py  
 
 ---
