@@ -17,7 +17,9 @@ GOKALP Daniel
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-- Epic et user stories (epic 3, 4, 5, 6): https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
+- Epic et user stories (epic 3, 4, 5, 6):  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/935f1f60f7396d788ed9220582a26183f4205b1f  
+https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8d00e24f2379e036624e393e4870ea6f127d8870 
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
