@@ -77,10 +77,18 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
-### 9. Séance 3 — Participation
+### 9. Séance 3 — Participation  
+* Participation active aux discussions du groupe, aux discussions avec le chatbot et à la recherche de nouvelles idées  
+* Création du mind-map et implémentation de la partie romance de ce dernier
+* Participation à l'élaboration du cahier des charges  
+* Participation à l'élaboration du diagramme UML
+* Création de la partie "Romance" du projet
+
 
 ### 10. Séance 3 — Git  
-* 12 commits
+* 12 commits  
+* Le format des commits présente un nom en rapport avec le contenu de ce dernier (ex: ajout barre interface graphique)
+
 
 ---
 
