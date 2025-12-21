@@ -58,8 +58,8 @@ https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/8c7c25b3be83d8c6341
    
 * Ajout décorateur et ternaire
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/03beb2ce73616f1d2a9f66166d90a6e1247953fc  
-** Ajout décorateur(lignes 44-->61)
-** Utilisation décorateur(lignes 308, 340)  
+  * Ajout décorateur(lignes 44-->61)
+  * Utilisation décorateur(lignes 308, 340)  
     
 * Ajout ternaire(ligne 450)  
 https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/commit/b676484a60f0aa1613e03579b85e7d654c6e3048  
