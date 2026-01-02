@@ -82,6 +82,15 @@ Le jeu sépare la logique narrative de l’affichage en utilisant des interfaces
 L’interface console affiche le texte du jeu dans le terminal et récupère les choix du joueur via l’entrée clavier, sans éléments graphiques.
 L’interface console est implémentée avec des entrées clavier (input) et des affichages texte (print), transmettant les choix du joueur au jeu via des fonctions de rappel (callbacks)
 
+Le choix de l'interface se fait tout au début:
+
+```bash
+Choisissez le mode de jeu :
+1) Terminal
+2) Interface graphique (Tkinter)
+>
+```
+
 #### 3.5 Cohérence
 
 #### 3.6 Interface GUI
@@ -91,6 +100,12 @@ L’interface graphique utilise Tkinter pour afficher l’histoire dans une fen�
 Le code de l’interface graphique est implémenté en Tkinter à l’aide de widgets (canvas, entry, button, progressbar) et de callbacks reliant les actions de l’utilisateur à la logique du jeu
 
 #### 3.7 Fichiers
+
+Le projet consiste en 
+
+- fichier  principal main.py avec  interfaces, classe Jeu et mondes romance et préhistoire
+- fichiers  mediéval et futuristes  (mondes)
+- fichier Readme.md
 
 #### 3.8 Qualité
 
