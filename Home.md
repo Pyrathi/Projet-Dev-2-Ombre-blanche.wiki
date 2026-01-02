@@ -49,7 +49,7 @@
 
 → *[Image du diagramme UML](https://github.com/Pyrathi/Projet-Dev-2-Ombre-blanche/blob/main/UML/uml.png)*
 
-Le diagramme de classes comporte une classe principale (Jeu) qui contient déjà deux mondes (romance et prehistoire) en méthode alors que les monde futuriste et médiévale se trouvent dans deux autres classes. Les classes utilisent un interface (soit en console, soit TK). Les exceptions (user defined) sont aussi présentes. Note: toutes les méthodes ne sont pas affichées par souci de clarté.
+Le diagramme de classes comporte une classe principale (Jeu) qui contient déjà deux mondes (romance et prehistoire) en méthode alors que les monde futuriste et médiévale se trouvent dans deux autres classes. Les classes utilisent une interface (soit en console, soit TK). Les exceptions (user defined) sont aussi présentes. Note: toutes les méthodes ne sont pas affichées par souci de clarté.
 
 #### 2.2 EPIC / User stories
 
